@@ -34,6 +34,7 @@ public class Vote implements Serializable {
         this.publishedAt = Instant.now();
     }
 
+    //tseting
     @Override
     public boolean equals(Object o) {
         if (this == o) return true;
